@@ -9,11 +9,12 @@ NVIDIA-accelerated, deep learned model support for object detection including De
 
 Isaac ROS Object Detection contains ROS 2 packages to perform object
 detection.
-`isaac_ros_rtdetr`, `isaac_ros_detectnet`, `isaac_ros_yolov8`, and `isaac_ros_grounding_dino` each provide a method for spatial
+`isaac_ros_rtdetr`, `isaac_ros_rfdetr`, `isaac_ros_detectnet`, `isaac_ros_yolov8`, and `isaac_ros_grounding_dino` each provide a method for spatial
 classification using bounding boxes with an input image. Classification
 is performed by a GPU-accelerated model of the appropriate architecture:
 
 - `isaac_ros_rtdetr`: [RT-DETR models](https://nvidia-isaac-ros.github.io/concepts/object_detection/rtdetr/index.html)
+- `isaac_ros_rfdetr`: [RF-DETR models](https://github.com/roboflow/rf-detr)
 - `isaac_ros_detectnet`: [DetectNet models](https://nvidia-isaac-ros.github.io/concepts/object_detection/detectnet/index.html)
 - `isaac_ros_yolov8`: [YOLOv8 models](https://nvidia-isaac-ros.github.io/concepts/object_detection/yolov8/index.html)
 - `isaac_ros_grounding_dino`: [Grounding DINO models](https://nvidia-isaac-ros.github.io/concepts/object_detection/grounding_dino/index.html)
